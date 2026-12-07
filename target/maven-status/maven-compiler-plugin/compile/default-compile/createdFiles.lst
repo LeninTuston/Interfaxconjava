@@ -1,0 +1,6 @@
+ec\edu\espoch\calculadorainterfazfxml\controlador\modelo\ControladorModelo.class
+module-info.class
+ec\edu\espoch\calculadorainterfazfxml\modelo\acces\InterfazOperacion.class
+ec\edu\espoch\calculadorainterfazfxml\modelo\data\Operaciones.class
+ec\edu\espoch\calculadorainterfazfxml\modelo\object\Operacion.class
+ec\edu\espoch\calculadorainterfazfxml\App.class
