@@ -51,8 +51,8 @@ public class InterfazPrincipalController {
     private void onSumar() {
         String numOne = txtPrimerNumero.getText();
         String numTwo = txtSegundoNumero.getText();
-        controladorModelo.controlarOperacion(numOne, numTwo);
-
+        String res=controladorModelo.controlarOperacion(numOne, numTwo);
+        Mostrar(res);
     }
 
     @FXML
@@ -70,11 +70,11 @@ public class InterfazPrincipalController {
         return txtSegundoNumero.getText();
     }
 
-    public void Mostrar(float respuesta) {
+    public void Mostrar(String res) {
 
-        System.out.println("La respuesta es: " + respuesta);
-        controlarOperacion;
-        lblResultado.setText(String);
+        System.out.println("La respuesta es: " + res);
+        
+        lblResultado.setText(res);
 
     }
 }

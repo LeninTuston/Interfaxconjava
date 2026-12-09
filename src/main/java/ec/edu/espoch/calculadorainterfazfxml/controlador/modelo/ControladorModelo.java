@@ -9,18 +9,19 @@ public class ControladorModelo {
 
     public String controlarOperacion(String one, String two) {
         InterfazPrincipalController interfazPrincipalController = new InterfazPrincipalController();
-        float respuesta = 0.0f;
+        
         try {
             float numUno = Float.parseFloat(one);
             float numDos = Float.parseFloat(two);
 
             Operacion operacion = new Operacion(numUno, numDos);
             InterfazOperacion intgerfazoperacion = new Operaciones();
-            respuesta = intgerfazoperacion.sumar(operacion);
+            float respuesta = intgerfazoperacion.sumar(operacion);
+            String res = String.valueOf(respuesta);
+            return res;
         } catch (Exception e) {
 
         }
-        String res = String.valueOf(respuesta);
-        return res;
+        return "";
     }
 }
