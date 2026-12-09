@@ -16,12 +16,7 @@ public class InterfazPrincipalController {
 
     ControladorModelo controladorModelo = new ControladorModelo();
 
-    // Clases CSS (definidas en interfazprincipal.css)
-    private static final String CLASE_CAMPO_ERROR = "campo-error";
-    private static final String CLASE_PANEL_ERROR = "panel-error";
-    private static final String CLASE_PANEL_EXITO = "panel-exito";
-    private static final String CLASE_MENSAJE_ERROR = "mensaje-error";
-    private static final String CLASE_MENSAJE_EXITO = "mensaje-exito";
+    
 
     @FXML
     private AnchorPane rootPane;
@@ -48,7 +43,7 @@ public class InterfazPrincipalController {
     private Label lblMensajeValidacion;
 
     @FXML
-    private void onSumar() {
+    private void Sumar() {
         String numOne = txtPrimerNumero.getText();
         String numTwo = txtSegundoNumero.getText();
         String res=controladorModelo.controlarOperacion(numOne, numTwo);
@@ -56,8 +51,10 @@ public class InterfazPrincipalController {
     }
 
     @FXML
-    private void onLimpiar() {
-
+    private void Limpiar() {
+        txtPrimerNumero.clear();
+        txtSegundoNumero.clear();
+        lblResultado.setText("");
     }
 
     public String getNumOne() {
